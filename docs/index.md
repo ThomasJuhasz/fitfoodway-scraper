@@ -9,31 +9,6 @@
 
 ---
 
-# 15/12/2026
-
-| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
-|--------------|-------------|----------|------------------|---------------------|
-| KalÃ³ria     | 1786.7 kcal (89%) | 2000 kcal | 213.3 kcal | 2039.7 kcal (102%) |
-| FehÃ©rje     | 155.3 g (86%) | 180 g | 24.7 g | 199.3 g (111%) |
-| ZsÃ­r        | 60.5 g (86%) | 70 g | 9.5 g | 63.4 g (91%) |
-| SzÃ©nhidrÃ¡t | 156 g (98%) | 160 g | 4 g | 166.4 g (104%) |
-| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
-| NÃ¡trium     | 4519 mg (196%) | 2300 mg | 0 | 5059 mg (220%) |
-
-**Summary of Nutrients:** Calories: 1786.7 kcal, Protein: 155.3 g, Fat: 60.5 g, Carbohydrates: 156 g, Fiber: 0 g, Sodium: 4519 mg
-
-
-**Ã‰telek:**
-- Frittata brokkolival, füstölt sajttal, csemege karaj krémsajttal és uborkával (521.6 kcal, 48.1g fehÃ©rje, 34g zsÃ­r, 4.8g szÃ©nhidrÃ¡t, 1808mg nÃ¡trium)
-- Csirkemell piri-piri szószban, sült burgonya, borsó, bab és bébi sárgarépa (107 kcal, 11.1g fehÃ©rje, 3.5g zsÃ­r, 6.3g szÃ©nhidrÃ¡t)
-- Marha hátszin vargánya gomba szósszal és barna rizzsel (755.7 kcal, 67.9g fehÃ©rje, 14g zsÃ­r, 89.8g szÃ©nhidrÃ¡t, 2672mg nÃ¡trium)
-- Fehérje cukorkák hajdináva (402.4 kcal, 28.2g fehÃ©rje, 9g zsÃ­r, 55.1g szÃ©nhidrÃ¡t, 39mg nÃ¡trium)
-
-
-**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
-- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
-- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
-
 # 16/12/2026
 
 | TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
@@ -128,6 +103,31 @@
 - Csirkemell gorgonzola szósszal és natúr burgonyával 350g/500g (807.8 kcal, 84g fehÃ©rje, 39.8g zsÃ­r, 35.9g szÃ©nhidrÃ¡t, 1493mg nÃ¡trium)
 - Sertés szelet káposzta saláta savanyúsággal, sajttal 350g/500g (445.8 kcal, 48.9g fehÃ©rje, 18.5g zsÃ­r, 17g szÃ©nhidrÃ¡t, 3105mg nÃ¡trium)
 - Protein keksz szalámi kókuszos 150g/200g (242.3 kcal, 16.7g fehÃ©rje, 14.9g zsÃ­r, 13.1g szÃ©nhidrÃ¡t, 79mg nÃ¡trium)
+
+
+**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
+- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
+- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
+
+# 04/01/2027
+
+| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
+|--------------|-------------|----------|------------------|---------------------|
+| KalÃ³ria     | 2694.3 kcal (135%) | 2000 kcal | 0 | 2947.3 kcal (147%) |
+| FehÃ©rje     | 197.2 g (110%) | 180 g | 0 | 241.2 g (134%) |
+| ZsÃ­r        | 147.3 g (210%) | 70 g | 0 | 150.2 g (215%) |
+| SzÃ©nhidrÃ¡t | 142.2 g (89%) | 160 g | 17.8 g | 152.6 g (95%) |
+| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
+| NÃ¡trium     | 6093 mg (265%) | 2300 mg | 0 | 6633 mg (288%) |
+
+**Summary of Nutrients:** Calories: 2694.3 kcal, Protein: 197.2 g, Fat: 147.3 g, Carbohydrates: 142.2 g, Fiber: 0 g, Sodium: 6093 mg
+
+
+**Ã‰telek:**
+- Sertésszelet szalonnával és erdei gombával, sült paprikával, cukkinivel és padlizsánnal (523.1 kcal, 39.8g fehÃ©rje, 35.4g zsÃ­r, 7.5g szÃ©nhidrÃ¡t, 1651mg nÃ¡trium)
+- Gnocchi di patate paradicsomszósszal, friss mozzarellával és bazsalikommal (885.9 kcal, 53.8g fehÃ©rje, 39.6g zsÃ­r, 71.5g szÃ©nhidrÃ¡t, 2830mg nÃ¡trium)
+- Csirkemell gorgonzola szósszal és dióval, párolt spenót bulgurral és mandulával (870 kcal, 70.3g fehÃ©rje, 55.1g zsÃ­r, 29.5g szÃ©nhidrÃ¡t, 1533mg nÃ¡trium)
+- Zab joghurttal, fehérjeporral, chiával, cseresznyével és mandulapehellyel (415.3 kcal, 33.3g fehÃ©rje, 17.2g zsÃ­r, 33.7g szÃ©nhidrÃ¡t, 79mg nÃ¡trium)
 
 
 **Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**

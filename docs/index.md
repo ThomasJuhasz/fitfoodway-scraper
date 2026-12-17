@@ -9,31 +9,6 @@
 
 ---
 
-# 16/12/2026
-
-| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
-|--------------|-------------|----------|------------------|---------------------|
-| KalÃ³ria     | 1628.6 kcal (81%) | 2000 kcal | 371.4 kcal | 1881.6 kcal (94%) |
-| FehÃ©rje     | 117.8 g (65%) | 180 g | 62.2 g | 161.8 g (90%) |
-| ZsÃ­r        | 81.4 g (116%) | 70 g | 0 | 84.3 g (120%) |
-| SzÃ©nhidrÃ¡t | 110.3 g (69%) | 160 g | 49.7 g | 120.7 g (75%) |
-| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
-| NÃ¡trium     | 3930 mg (171%) | 2300 mg | 0 | 4470 mg (194%) |
-
-**Summary of Nutrients:** Calories: 1628.6 kcal, Protein: 117.8 g, Fat: 81.4 g, Carbohydrates: 110.3 g, Fiber: 0 g, Sodium: 3930 mg
-
-
-**Ã‰telek:**
-- Füstölt sonka lencseszemekkel, sajttal, koktélparadicsommal és sült kenyérrel (733.5 kcal, 39.6g fehÃ©rje, 33.9g zsÃ­r, 61.4g szÃ©nhidrÃ¡t, 2397mg nÃ¡trium)
-- Kemencében sült sertés szűzpecsenye vörösbabbal, csicseriborsóval és céklasalátával ecetes uborkával (115.8 kcal, 14.9g fehÃ©rje, 2.5g zsÃ­r, 6.3g szÃ©nhidrÃ¡t)
-- Pisztrángfilé pesto szósszal sárgarépával és zöldbabbal (505.9 kcal, 34.8g fehÃ©rje, 37.3g zsÃ­r, 14.9g szÃ©nhidrÃ¡t, 1454mg nÃ¡trium)
-- Protein smoothie  eperrel és banánnal (273.4 kcal, 28.5g fehÃ©rje, 7.7g zsÃ­r, 27.7g szÃ©nhidrÃ¡t, 79mg nÃ¡trium)
-
-
-**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
-- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
-- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
-
 # 17/12/2026
 
 | TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
@@ -128,6 +103,31 @@
 - Gnocchi di patate paradicsomszósszal, friss mozzarellával és bazsalikommal (885.9 kcal, 53.8g fehÃ©rje, 39.6g zsÃ­r, 71.5g szÃ©nhidrÃ¡t, 2830mg nÃ¡trium)
 - Csirkemell gorgonzola szósszal és dióval, párolt spenót bulgurral és mandulával (870 kcal, 70.3g fehÃ©rje, 55.1g zsÃ­r, 29.5g szÃ©nhidrÃ¡t, 1533mg nÃ¡trium)
 - Zab joghurttal, fehérjeporral, chiával, cseresznyével és mandulapehellyel (415.3 kcal, 33.3g fehÃ©rje, 17.2g zsÃ­r, 33.7g szÃ©nhidrÃ¡t, 79mg nÃ¡trium)
+
+
+**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
+- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
+- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
+
+# 05/01/2027
+
+| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
+|--------------|-------------|----------|------------------|---------------------|
+| KalÃ³ria     | 916 kcal (46%) | 2000 kcal | 1084 kcal | 1169 kcal (58%) |
+| FehÃ©rje     | 93 g (52%) | 180 g | 87 g | 137 g (76%) |
+| ZsÃ­r        | 38.9 g (56%) | 70 g | 31.1 g | 41.8 g (60%) |
+| SzÃ©nhidrÃ¡t | 49.9 g (31%) | 160 g | 110.1 g | 60.3 g (38%) |
+| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
+| NÃ¡trium     | 1808 mg (79%) | 2300 mg | 492 mg | 2348 mg (102%) |
+
+**Summary of Nutrients:** Calories: 916 kcal, Protein: 93 g, Fat: 38.9 g, Carbohydrates: 49.9 g, Fiber: 0 g, Sodium: 1808 mg
+
+
+**Ã‰telek:**
+- Frittata csemege karajjal, feta sajttal és zöldhagymával, brokkolival, póréhagymával, koktélparadicsommal és olajbogyóval (419.7 kcal, 48.2g fehÃ©rje, 21.2g zsÃ­r, 7.8g szÃ©nhidrÃ¡t, 1808mg nÃ¡trium)
+- Sertés szelet magvakkal és barna szósszal, rizzsel, paradicsommal és zöldbabbal tejszínes szószban (159.1 kcal, 11.7g fehÃ©rje, 7.6g zsÃ­r, 11.2g szÃ©nhidrÃ¡t)
+- Marha raguval, bulgurral és paradicsomszósszal töltött paprika (107 kcal, 10.4g fehÃ©rje, 2.8g zsÃ­r, 9.5g szÃ©nhidrÃ¡t)
+- Protein smoothie kókusztejjel, banánnal és szentjánoskenyérrel (230.2 kcal, 22.7g fehÃ©rje, 7.3g zsÃ­r, 21.4g szÃ©nhidrÃ¡t, 0mg nÃ¡trium)
 
 
 **Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**

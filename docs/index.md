@@ -9,31 +9,6 @@
 
 ---
 
-# 17/12/2026
-
-| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
-|--------------|-------------|----------|------------------|---------------------|
-| KalÃ³ria     | 2050.3 kcal (103%) | 2000 kcal | 0 | 2303.3 kcal (115%) |
-| FehÃ©rje     | 185 g (103%) | 180 g | 0 | 229 g (127%) |
-| ZsÃ­r        | 77.9 g (111%) | 70 g | 0 | 80.8 g (115%) |
-| SzÃ©nhidrÃ¡t | 147.3 g (92%) | 160 g | 12.7 g | 157.7 g (99%) |
-| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
-| NÃ¡trium     | 4834 mg (210%) | 2300 mg | 0 | 5374 mg (234%) |
-
-**Summary of Nutrients:** Calories: 2050.3 kcal, Protein: 185 g, Fat: 77.9 g, Carbohydrates: 147.3 g, Fiber: 0 g, Sodium: 4834 mg
-
-
-**Ã‰telek:**
-- Pulykamell spenóttal, tojással és sajttal (464.8 kcal, 25.9g fehÃ©rje, 32.9g zsÃ­r, 13.8g szÃ©nhidrÃ¡t, 1886mg nÃ¡trium)
-- Teljeskiörlésű penne marharaguval (685.6 kcal, 78.3g fehÃ©rje, 20.9g zsÃ­r, 43.6g szÃ©nhidrÃ¡t, 1611mg nÃ¡trium)
-- Joghurtban és lime-ban pácolt  csirkecombfilé rizzsel és zöldségekkel (478.7 kcal, 48.4g fehÃ©rje, 13.9g zsÃ­r, 36.3g szÃ©nhidrÃ¡t, 1258mg nÃ¡trium)
-- Protein smoothie banánnal, zabbal és mandulatejjel (421.2 kcal, 32.4g fehÃ©rje, 10.2g zsÃ­r, 53.6g szÃ©nhidrÃ¡t, 79mg nÃ¡trium)
-
-
-**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
-- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
-- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
-
 # 18/12/2026
 
 | TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
@@ -128,6 +103,31 @@
 - Sertés szelet magvakkal és barna szósszal, rizzsel, paradicsommal és zöldbabbal tejszínes szószban (159.1 kcal, 11.7g fehÃ©rje, 7.6g zsÃ­r, 11.2g szÃ©nhidrÃ¡t)
 - Marha raguval, bulgurral és paradicsomszósszal töltött paprika (107 kcal, 10.4g fehÃ©rje, 2.8g zsÃ­r, 9.5g szÃ©nhidrÃ¡t)
 - Protein smoothie kókusztejjel, banánnal és szentjánoskenyérrel (230.2 kcal, 22.7g fehÃ©rje, 7.3g zsÃ­r, 21.4g szÃ©nhidrÃ¡t, 0mg nÃ¡trium)
+
+
+**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
+- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
+- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
+
+# 06/01/2027
+
+| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
+|--------------|-------------|----------|------------------|---------------------|
+| KalÃ³ria     | 1211.5 kcal (61%) | 2000 kcal | 788.5 kcal | 1464.5 kcal (73%) |
+| FehÃ©rje     | 84.3 g (47%) | 180 g | 95.7 g | 128.3 g (71%) |
+| ZsÃ­r        | 80.4 g (115%) | 70 g | 0 | 83.3 g (119%) |
+| SzÃ©nhidrÃ¡t | 53.6 g (34%) | 160 g | 106.4 g | 64 g (40%) |
+| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
+| NÃ¡trium     | 1925 mg (84%) | 2300 mg | 375 mg | 2465 mg (107%) |
+
+**Summary of Nutrients:** Calories: 1211.5 kcal, Protein: 84.3 g, Fat: 80.4 g, Carbohydrates: 53.6 g, Fiber: 0 g, Sodium: 1925 mg
+
+
+**Ã‰telek:**
+- Krémsajt trió kacsamájjal, főtt tojással, tarka paprikával, uborkával és tökmaggal (843.4 kcal, 58.2g fehÃ©rje, 65.8g zsÃ­r, 22.7g szÃ©nhidrÃ¡t, 1886mg nÃ¡trium)
+- Fűszeres pulykamell burgonyával, sárgarépával, zellerrel és paszternákkal sütőben (132.6 kcal, 15.9g fehÃ©rje, 4.6g zsÃ­r, 6.6g szÃ©nhidrÃ¡t)
+- Falafel  tabbouleh salátával és grillezett haloumival (181.5 kcal, 7.6g fehÃ©rje, 8.9g zsÃ­r, 16g szÃ©nhidrÃ¡t)
+- Smoothie banánnal és eperrel (54 kcal, 2.6g fehÃ©rje, 1.1g zsÃ­r, 8.3g szÃ©nhidrÃ¡t, 39mg nÃ¡trium)
 
 
 **Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**

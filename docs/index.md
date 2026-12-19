@@ -9,31 +9,6 @@
 
 ---
 
-# 19/12/2026
-
-| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
-|--------------|-------------|----------|------------------|---------------------|
-| KalÃ³ria     | 2174.7 kcal (109%) | 2000 kcal | 0 | 2427.7 kcal (121%) |
-| FehÃ©rje     | 185.6 g (103%) | 180 g | 0 | 229.6 g (128%) |
-| ZsÃ­r        | 123.1 g (176%) | 70 g | 0 | 126 g (180%) |
-| SzÃ©nhidrÃ¡t | 83.1 g (52%) | 160 g | 76.9 g | 93.5 g (58%) |
-| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
-| NÃ¡trium     | 6799 mg (296%) | 2300 mg | 0 | 7339 mg (319%) |
-
-**Summary of Nutrients:** Calories: 2174.7 kcal, Protein: 185.6 g, Fat: 123.1 g, Carbohydrates: 83.1 g, Fiber: 0 g, Sodium: 6799 mg
-
-
-**Ã‰telek:**
-- Tojás spenóttal, füstölt sonkával és parmezánnal, feta sajttal, koktélparadicsommal és olajbogyóval 300g/400g (678.8 kcal, 36g fehÃ©rje, 49.9g zsÃ­r, 17.1g szÃ©nhidrÃ¡t, 2122mg nÃ¡trium)
-- Csirkemell gorgonzola szósszal és natúr burgonyával 350g/500g (807.8 kcal, 84g fehÃ©rje, 39.8g zsÃ­r, 35.9g szÃ©nhidrÃ¡t, 1493mg nÃ¡trium)
-- Sertés szelet káposzta saláta savanyúsággal, sajttal 350g/500g (445.8 kcal, 48.9g fehÃ©rje, 18.5g zsÃ­r, 17g szÃ©nhidrÃ¡t, 3105mg nÃ¡trium)
-- Protein keksz szalámi kókuszos 150g/200g (242.3 kcal, 16.7g fehÃ©rje, 14.9g zsÃ­r, 13.1g szÃ©nhidrÃ¡t, 79mg nÃ¡trium)
-
-
-**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
-- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
-- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
-
 # 04/01/2027
 
 | TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
@@ -128,6 +103,31 @@
 - Paella garnélarákkal és tőkehalfilével (87.5 kcal, 9.3g fehÃ©rje, 1.5g zsÃ­r, 9.4g szÃ©nhidrÃ¡t)
 - Sült csirkemell édesburgonyapürével, gombával, brokkolival, olajbogyóval és gránátalmás vörösboros szósszal (150.1 kcal, 14.8g fehÃ©rje, 6.8g zsÃ­r, 4.9g szÃ©nhidrÃ¡t)
 - Protein smoothie banánnal és cseresznyével (310.2 kcal, 26.9g fehÃ©rje, 6.9g zsÃ­r, 40.2g szÃ©nhidrÃ¡t, 39mg nÃ¡trium)
+
+
+**Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
+- Fehérjepor shake (1 adag vízzel) Ã— 1 (120 kcal, 24g fehÃ©rje, 1.5g zsÃ­r, 2g szÃ©nhidrÃ¡t, 150mg nÃ¡trium)
+- Fibershake Ã— 1 (133 kcal, 20g fehÃ©rje, 1.4g zsÃ­r, 8.4g szÃ©nhidrÃ¡t, 10.2g rost, 390mg nÃ¡trium)
+
+# 08/01/2027
+
+| TÃ¡panyag      | Fogyasztott | AjÃ¡nlott | HiÃ¡nyzik a cÃ©lig | Extra utÃ¡n Ã¶sszesen |
+|--------------|-------------|----------|------------------|---------------------|
+| KalÃ³ria     | 2132.8 kcal (107%) | 2000 kcal | 0 | 2385.8 kcal (119%) |
+| FehÃ©rje     | 151.1 g (84%) | 180 g | 28.9 g | 195.1 g (108%) |
+| ZsÃ­r        | 97.1 g (139%) | 70 g | 0 | 100 g (143%) |
+| SzÃ©nhidrÃ¡t | 154.6 g (97%) | 160 g | 5.4 g | 165 g (103%) |
+| Rost         | 0 g (0%) | 30 g | 30 g | 10.2 g (34%) |
+| NÃ¡trium     | 2594 mg (113%) | 2300 mg | 0 | 3134 mg (136%) |
+
+**Summary of Nutrients:** Calories: 2132.8 kcal, Protein: 151.1 g, Fat: 97.1 g, Carbohydrates: 154.6 g, Fiber: 0 g, Sodium: 2594 mg
+
+
+**Ã‰telek:**
+- Teljes kiőrlésű fehérje palacsinta édes sajttal, mazsolával és juharsziruppal (656.1 kcal, 36.8g fehÃ©rje, 17.6g zsÃ­r, 81g szÃ©nhidrÃ¡t, 197mg nÃ¡trium)
+- Marha steak demiglace szósszal, paszternákpürével, sárgarépával, cukkinivel és céklával (446 kcal, 58.2g fehÃ©rje, 16g zsÃ­r, 13.4g szÃ©nhidrÃ¡t, 1258mg nÃ¡trium)
+- 4 sajt saláta (643.9 kcal, 28.2g fehÃ©rje, 51.9g zsÃ­r, 13.3g szÃ©nhidrÃ¡t, 1100mg nÃ¡trium)
+- Protein joghurt és mangó parfé (386.8 kcal, 27.9g fehÃ©rje, 11.6g zsÃ­r, 46.9g szÃ©nhidrÃ¡t, 39mg nÃ¡trium)
 
 
 **Javasolt kiegÃ©szÃ­tÅ‘ Ã©telek a cÃ©l elÃ©rÃ©sÃ©hez:**
